@@ -1,6 +1,12 @@
 # ECO_optimization
 
-Hybrid global-optimization algorithm for non-convex, multi-modal benchmark functions under a fixed evaluation budget. Evolutionary Computation course project (ECO — *Ewolucyjne Obliczenia*).
+Hybrid global-optimization algorithm for non-convex, multi-modal benchmark functions under a fixed evaluation budget.
+
+---
+
+![example benchmark function](docs/images/preview.png)
+
+---
 
 ## Approach
 
@@ -20,11 +26,11 @@ The budget is split between the two phases. A run counts as a success if the fou
 Success rates over 100 repetitions:
 
 | Budget | Mean success |
-|---|---|
-| 100   | 62% |
-| 500   | 74% |
-| 1000  | 78% |
-| 2000  | 86% |
+| ------ | ------------ |
+| 100    | 62%          |
+| 500    | 74%          |
+| 1000   | 78%          |
+| 2000   | 86%          |
 
 Perfect (100%) on 14 of 20 functions at budget 1000. Weakest: Adjiman (4%), Schwefel22_4D (26%) — both highly deceptive with many local minima.
 
